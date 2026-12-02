@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "vivo-fabric-tv-of6es3_Pc_k-",
+      "n": "of6es3_Pc_k-Y6YR8s1hFEe9rQpwvO58IjlFeAg4pRKo1g-g2scC9gc3NrpedoV18x8vqcC4rlAvImmh26DVQnK-4JW0TcmUBVhodKDW1VTDoxt_W7oBHOXE6wTI7xYMdTcbg2QKGeorA6GZ3RbqUBe3FKiBF3RGdJmqvA38aa5FTiMHXaXr5-ERlORsr16KYZORpgjiHfSjiFwLzl7NlrLoEc8174huvaqOvcFyWdxP0zNfkXWlEGUzqEktjMdhS2LTbOAak0o6ABKIa6Vd7J4RlZPdCei9IrFh67LMb9w4_Iokg5RVnwv9NmvINbfSL4zkAkSKkf_HLNNusrAgdQ",
+      "e": "AQAB"
+    }
+  ]
+}
